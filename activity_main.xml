@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/etTime"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="15dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:layout_marginBottom="30dp"
+        android:text="Daily Social Suggester"
+        android:textSize="28sp"
+        android:fontFamily="sans-serif-smallcaps"
+        android:textStyle="bold"/>
+
+
+    <EditText
+            android:id="@+id/timeInput"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="50dp"
+            android:ems="15"
+            android:hint="Type 'Morning or Afternoon"
+            android:textStyle="italic"
+            />
+
+    <TextView
+        android:id="@+id/displaySuggest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Suggestion "
+        android:textSize="20sp"
+        android:layout_marginTop="14dp"
+        android:padding="40dp"/>
+
+        <Button
+            android:id="@+id/suggestButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What should this button do?"
+            android:layout_marginTop="30dp"
+            android:textSize="20sp"
+            android:padding="17dp"/>
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:layout_marginTop="15dp"
+            android:minWidth="150dp"
+            android:textSize="20sp"
+            android:padding="12dp"/>
+
+   </LinearLayout>
